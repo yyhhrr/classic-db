@@ -991,6 +991,30 @@ INSERT INTO `creature_linking` (`guid`, `master_guid`, `flag`) VALUES
 (@CGUID+335, @CGUID+331, 1167),
 (@CGUID+339, @CGUID+331, 1167);
 
+-- Stop every static Vekniss Drone from respawning after Fankriss dies.
+REPLACE INTO `creature_linking` (`guid`, `master_guid`, `flag`) VALUES
+(@CGUID+182, @CGUID+458, 1024),
+(@CGUID+183, @CGUID+458, 1024),
+(@CGUID+184, @CGUID+458, 1024),
+(@CGUID+185, @CGUID+458, 1024),
+(@CGUID+186, @CGUID+458, 1024),
+(@CGUID+312, @CGUID+458, 1024),
+(@CGUID+313, @CGUID+458, 1024),
+(@CGUID+314, @CGUID+458, 1024),
+(@CGUID+315, @CGUID+458, 1024),
+(@CGUID+316, @CGUID+458, 1024),
+(@CGUID+317, @CGUID+458, 1024),
+(@CGUID+318, @CGUID+458, 1024),
+(@CGUID+319, @CGUID+458, 1024),
+(@CGUID+320, @CGUID+458, 1024),
+(@CGUID+321, @CGUID+458, 1024),
+(@CGUID+322, @CGUID+458, 1024),
+(@CGUID+323, @CGUID+458, 1024),
+(@CGUID+324, @CGUID+458, 1024),
+(@CGUID+325, @CGUID+458, 1024),
+(@CGUID+326, @CGUID+458, 1024),
+(@CGUID+327, @CGUID+458, 1024);
+
 REPLACE INTO `creature_linking_template` (`entry`, `map`, `master_entry`, `flag`, `search_range`) VALUES
 (15229, 531, 15510, 1024, 0), -- Vekniss Soldier -> Fankriss the Unyielding
 (15240, 531, 15509, 1024, 0), -- Vekniss Hive Crawler -> Princess Huhuran
@@ -1624,6 +1648,28 @@ INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`) VALUES
 (@GROUP_ID+19, @CGUID+30, 0),(@GROUP_ID+19, @CGUID+31, 1),(@GROUP_ID+19, @CGUID+32, 2),(@GROUP_ID+19, @CGUID+33, 3),(@GROUP_ID+19, @CGUID+34, 4),(@GROUP_ID+19, @CGUID+35, 5),
 (@GROUP_ID+20, @CGUID+36, 0),(@GROUP_ID+20, @CGUID+37, 1),(@GROUP_ID+20, @CGUID+38, 2),(@GROUP_ID+20, @CGUID+39, 3),(@GROUP_ID+20, @CGUID+40, 4),(@GROUP_ID+20, @CGUID+41, 5),
 (@GROUP_ID+21, @CGUID+42, 0),(@GROUP_ID+21, @CGUID+43, 1),(@GROUP_ID+21, @CGUID+44, 2),(@GROUP_ID+21, @CGUID+45, 3),(@GROUP_ID+21, @CGUID+46, 4),(@GROUP_ID+21, @CGUID+47, 5);
+
+-- The two Sentinel packs use fixed membership. C'Thun's Grasp props are only present before his death.
+REPLACE INTO `conditions` (`condition_entry`, `type`, `value1`, `comments`) VALUES
+(5310024, 18, 5310024, 'Temple of Ahn''Qiraj - C''Thun has not been defeated');
+
+REPLACE INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flags`) VALUES
+(@GROUP_ID+22, 'Temple of Ahn''Qiraj - Anubisath Sentinels (entrance)', 0, 0, 0, 5),
+(@GROUP_ID+23, 'Temple of Ahn''Qiraj - Anubisath Sentinels (outer platform)', 0, 0, 0, 5),
+(@GROUP_ID+24, 'Temple of Ahn''Qiraj - Grasp of C''Thun', 1, 0, 5310024, 8);
+
+REPLACE INTO `spawn_group_spawn` (`Id`, `Guid`) VALUES
+(@GROUP_ID+22, @CGUID+166),
+(@GROUP_ID+22, @CGUID+167),
+(@GROUP_ID+22, @CGUID+168),
+(@GROUP_ID+22, @CGUID+169),
+(@GROUP_ID+23, @CGUID+170),
+(@GROUP_ID+23, @CGUID+171),
+(@GROUP_ID+23, @CGUID+172),
+(@GROUP_ID+23, @CGUID+173),
+(@GROUP_ID+24, @OGUID+15),
+(@GROUP_ID+24, @OGUID+16),
+(@GROUP_ID+24, @OGUID+17);
 
 INSERT INTO `spawn_group_formation` (`Id`, `FormationType`, `FormationSpread`, `FormationOptions`, `PathId`, `MovementType`, `Comment`) VALUES
 (@GROUP_ID+0, 6, 6, 0, @GROUP_ID+0, 4, 'Temple of Ahn\'Qiraj - Qiraji Champion (5) Patrol 000'),
