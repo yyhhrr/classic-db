@@ -999,7 +999,7 @@ REPLACE INTO `creature_linking_template` (`entry`, `map`, `master_entry`, `flag`
 (15249, 531, 15235, 1667, 8), -- Qiraji Lasher -> Vekniss Stinger
 (15262, 531, 15263, 1024, 0), -- Obsidian Eradicator -> The Prophet Skeram
 (15264, 531, 15263, 1024, 0), -- Anubisath Sentinel -> The Prophet Skeram
-(15276, 531, 15275, 143, 0), -- Emperor Vek'lor -> Emperor Vek'nilash
+(15276, 531, 15275, 3, 0), -- Emperor Vek'lor -> Emperor Vek'nilash (bidirectional aggro)
 (15277, 531, 15276, 1025, 0), -- Anubisath Defender -> Emperor Vek'lor
 (15316, 531, 15276, 1156, 0), -- Qiraji Scarab -> Emperor Vek'lor
 (15317, 531, 15276, 1156, 0), -- Qiraji Scorpion -> Emperor Vek'lor
