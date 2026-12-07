@@ -18295,7 +18295,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1562201','15622','11','0','100','0','0','0','0','0','0','0','11','22913','15','0','0','0','0','0','0','0','0','0','Vekniss Borer - Cast Random Aggro on Spawn'),
 -- Spawn of Fankriss 15630
 ('1563001','15630','11','0','100','0','0','0','0','0','0','0','11','25680','15','0','0','0','0','0','0','0','0','0','Spawn of Fankriss - Cast Random Aggro on Spawn'),
-('1563002','15630','0','0','100','1024','20000','20000','0','0','0','0','11','26662','0','7','1','1191','0','0','0','0','0','0','Spawn of Fankriss - Cast Berserk'),
+('1563002','15630','0','0','100','1024','30000','30000','0','0','0','0','11','26662','0','7','1','1191','0','0','0','0','0','0','Spawn of Fankriss - Cast Berserk'),
 -- Glob of Viscidus (15667) - npc_glob_of_viscidus
 -- Dirt Mound 15712 - npc_ouro_mound
 -- Ouro Trigger 15717 - npc_ouro_trigger
