@@ -1026,7 +1026,34 @@ INSERT INTO `creature_linking` (`guid`, `master_guid`, `flag`) VALUES
 (@CGUID+336, @CGUID+340, 3), -- Patchwork Golem -> Patchwork Golem
 (@CGUID+337, @CGUID+340, 3), -- Patchwork Golem -> Patchwork Golem
 (@CGUID+341, @CGUID+340, 3), -- Patchwork Golem -> Patchwork Golem
-(@CGUID+651, @CGUID+650, 515), -- Deathknight Captain -> Deathknight Captain
+(@CGUID+651, @CGUID+650, 515+16384), -- Deathknight Captain -> Deathknight Captain
+-- Razuvious pulls the stable trash and resets it on evade.
+(@CGUID+645, @CGUID+588, 16385), (@CGUID+646, @CGUID+588, 16385), (@CGUID+647, @CGUID+588, 16385),
+(@CGUID+648, @CGUID+588, 16385), (@CGUID+649, @CGUID+588, 16385), (@CGUID+650, @CGUID+588, 16385),
+(@CGUID+652, @CGUID+588, 16385), (@CGUID+653, @CGUID+588, 16385), (@CGUID+654, @CGUID+588, 16385),
+(@CGUID+655, @CGUID+588, 16385), (@CGUID+656, @CGUID+588, 16385), (@CGUID+658, @CGUID+588, 16385),
+(@CGUID+659, @CGUID+588, 16385), (@CGUID+660, @CGUID+588, 16385), (@CGUID+661, @CGUID+588, 16385),
+(@CGUID+662, @CGUID+588, 16385), (@CGUID+663, @CGUID+588, 16385), (@CGUID+664, @CGUID+588, 16385),
+(@CGUID+665, @CGUID+588, 16385), (@CGUID+666, @CGUID+588, 16385), (@CGUID+667, @CGUID+588, 16385),
+(@CGUID+668, @CGUID+588, 16385), (@CGUID+669, @CGUID+588, 16385), (@CGUID+670, @CGUID+588, 16385),
+(@CGUID+671, @CGUID+588, 16385), (@CGUID+672, @CGUID+588, 16385), (@CGUID+673, @CGUID+588, 16385),
+(@CGUID+674, @CGUID+588, 16385), (@CGUID+675, @CGUID+588, 16385), (@CGUID+679, @CGUID+588, 16385),
+(@CGUID+680, @CGUID+588, 16385), (@CGUID+681, @CGUID+588, 16385), (@CGUID+682, @CGUID+588, 16385),
+(@CGUID+683, @CGUID+588, 16385), (@CGUID+684, @CGUID+588, 16385), (@CGUID+685, @CGUID+588, 16385),
+(@CGUID+686, @CGUID+588, 16385), (@CGUID+698, @CGUID+588, 16385), (@CGUID+699, @CGUID+588, 16385),
+(@CGUID+700, @CGUID+588, 16385), (@CGUID+701, @CGUID+588, 16385), (@CGUID+704, @CGUID+588, 16385),
+(@CGUID+705, @CGUID+588, 16385), (@CGUID+706, @CGUID+588, 16385), (@CGUID+707, @CGUID+588, 16385),
+(@CGUID+709, @CGUID+588, 16385), (@CGUID+710, @CGUID+588, 16385), (@CGUID+711, @CGUID+588, 16385),
+(@CGUID+714, @CGUID+588, 16385), (@CGUID+715, @CGUID+588, 16385), (@CGUID+716, @CGUID+588, 16385),
+(@CGUID+717, @CGUID+588, 16385), (@CGUID+718, @CGUID+588, 16385), (@CGUID+727, @CGUID+588, 16385),
+(@CGUID+728, @CGUID+588, 16385), (@CGUID+729, @CGUID+588, 16385), (@CGUID+730, @CGUID+588, 16385),
+(@CGUID+1030, @CGUID+588, 16385), (@CGUID+1158, @CGUID+588, 16385), (@CGUID+1159, @CGUID+588, 16385),
+(@CGUID+1160, @CGUID+588, 16385), (@CGUID+1161, @CGUID+588, 16385), (@CGUID+1162, @CGUID+588, 16385),
+(@CGUID+1163, @CGUID+588, 16385), (@CGUID+1164, @CGUID+588, 16385), (@CGUID+1165, @CGUID+588, 16385),
+(@CGUID+1166, @CGUID+588, 16385), (@CGUID+1167, @CGUID+588, 16385), (@CGUID+1168, @CGUID+588, 16385),
+(@CGUID+1169, @CGUID+588, 16385), (@CGUID+1260, @CGUID+588, 16385), (@CGUID+1261, @CGUID+588, 16385),
+(@CGUID+1270, @CGUID+588, 16385), (@CGUID+1271, @CGUID+588, 16385), (@CGUID+1280, @CGUID+588, 16385),
+(@CGUID+1281, @CGUID+588, 16385), (@CGUID+1290, @CGUID+588, 16385), (@CGUID+1291, @CGUID+588, 16385),
 (@CGUID+759, @CGUID+143, 1+4+128+1024), -- Tesla Coil -> Stalagg
 (@CGUID+760, @CGUID+144, 1+4+128+1024), -- Tesla Coil -> Feugen
 (@CGUID+857, @CGUID+859, 515), -- Plagued Ghoul -> Plagued Ghoul
@@ -1130,7 +1157,7 @@ REPLACE INTO `creature_linking_template` (`entry`, `map`, `master_entry`, `flag`
 (16776, 533, 16065, 256, 0), -- Spirit of Blaumeux -> Lady Blaumeux
 (16777, 533, 16063, 256, 0), -- Spirit of Zeliek -> Sir Zeliek
 (16778, 533, 16064, 256, 0), -- Spirit of Korth'azz -> Thane Korth'azz
-(16803, 533, 16061, 7+16384, 0); -- Deathknight Understudy -> Instructor Razuvious
+(16803, 533, 16061, 7+1024+16384, 0); -- Deathknight Understudy -> Instructor Razuvious
 
 INSERT INTO `creature_spawn_entry` (`guid`, `entry`) VALUES
 (@CGUID+342, 16018), (@CGUID+342, 16029), -- Bile Retcher, Sludge Belcher
@@ -2312,6 +2339,8 @@ INSERT INTO `creature` (`guid`, `id`, `map`, `position_x`, `position_y`, `positi
 -- ===========
 -- GAMEOBJECTS
 -- ===========
+
+UPDATE `gameobject_template` SET `data0` = 0 WHERE `entry` = 181124 AND `type` = 0;
 
 INSERT INTO `gameobject` (`guid`, `id`, `map`, `position_x`, `position_y`, `position_z`, `orientation`, `rotation0`, `rotation1`, `rotation2`, `rotation3`, `spawntimesecsmin`, `spawntimesecsmax`) VALUES
 (@OGUID+1, 175369, 533, 3185.48, -4039.1, 107.792, 3.12412, 0, 0, 0.999962, 0.00873622, 0, 0), -- Elders' Square Service Entrance
