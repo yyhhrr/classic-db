@@ -1146,9 +1146,9 @@ INSERT INTO `creature_linking` (`guid`, `master_guid`, `flag`) VALUES
 (@CGUID+1017, @CGUID+1016, 512); -- Necro Stalker -> Necro Stalker
 
 REPLACE INTO `creature_linking_template` (`entry`, `map`, `master_entry`, `flag`, `search_range`) VALUES
-(16063, 533, 16062, 143, 0), -- Sir Zeliek -> Highlord Mograine
-(16064, 533, 16062, 143, 0), -- Thane Korth'azz -> Highlord Mograine
-(16065, 533, 16062, 143, 0), -- Lady Blaumeux -> Highlord Mograine
+(16063, 533, 16062, 3, 0), -- Sir Zeliek -> Highlord Mograine (aggro only)
+(16064, 533, 16062, 3, 0), -- Thane Korth'azz -> Highlord Mograine (aggro only)
+(16065, 533, 16062, 3, 0), -- Lady Blaumeux -> Highlord Mograine (aggro only)
 (16360, 533, 15932, 4112, 0), -- Zombie Chow -> Gluth
 (16505, 533, 15953, 7, 0), -- Naxxramas Follower -> Grand Widow Faerlina
 (16506, 533, 15953, 7, 0), -- Naxxramas Worshipper -> Grand Widow Faerlina
