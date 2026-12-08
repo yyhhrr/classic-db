@@ -2827,7 +2827,7 @@ INSERT INTO `game_event_creature` (`guid`, `event`) VALUES
 
 INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flags`) VALUES
 (@SGUID+000, 'Naxxramas - Deathknight Vindicator (3) Patrol 000', 0, 0, 0, 1),
-(@SGUID+001, 'Naxxramas - Deathknight Vindicator (3) Patrol 001', 0, 0, 0, 1),
+(@SGUID+001, 'Naxxramas - Deathknight Vindicator (3) Patrol 001', 0, 0, 0, 9),
 (@SGUID+002, 'Naxxramas - Deathknight Vindicator (3) Patrol 002', 0, 0, 0, 1),
 (@SGUID+003, 'Naxxramas - Deathknight Vindicator (3) Patrol 003', 0, 0, 0, 1),
 (@SGUID+004, 'Naxxramas - Deathknight Vindicator (3) Patrol 004', 0, 0, 0, 1),
@@ -2851,6 +2851,11 @@ INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flag
 (@SGUID+022, 'Naxxramas - Skeletal Steed (2) Standing 001', 0, 0, 0, 1),
 (@SGUID+023, 'Naxxramas - Skeletal Steed (2) Standing 002', 0, 0, 0, 1),
 (@SGUID+024, 'Naxxramas - Skeletal Steed (2) Standing 003', 0, 0, 0, 1);
+
+REPLACE INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flags`) VALUES
+(@SGUID+025, 'Naxxramas - Heigan Passage Acolytes', 0, 2, 0, 8),
+(@SGUID+026, 'Naxxramas - Heigan Passage Ghouls 1', 0, 4, 0, 8),
+(@SGUID+027, 'Naxxramas - Heigan Passage Ghouls 2', 0, 4, 0, 8);
 
 INSERT INTO `spawn_group_entry` (`Id`, `Entry`, `MinCount`, `MaxCount`, `Chance`) VALUES
 (@SGUID+013, 16194, 0, 2, 0), -- Unholy Axe
@@ -2930,6 +2935,18 @@ INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`, `Chance`) VALUES
 (@SGUID+023, @CGUID+1281, 1, 0),
 (@SGUID+024, @CGUID+1290, 0, 0),
 (@SGUID+024, @CGUID+1291, 1, 0);
+
+REPLACE INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`, `Chance`) VALUES
+(@SGUID+025, @CGUID+825, 0, 0),
+(@SGUID+025, @CGUID+826, 1, 0),
+(@SGUID+026, @CGUID+961, 0, 0),
+(@SGUID+026, @CGUID+962, 1, 0),
+(@SGUID+026, @CGUID+963, 2, 0),
+(@SGUID+026, @CGUID+964, 3, 0),
+(@SGUID+027, @CGUID+965, 0, 0),
+(@SGUID+027, @CGUID+966, 1, 0),
+(@SGUID+027, @CGUID+967, 2, 0),
+(@SGUID+027, @CGUID+968, 3, 0);
 
 INSERT INTO `spawn_group_formation` (`Id`, `FormationType`, `FormationSpread`, `FormationOptions`, `PathId`, `MovementType`, `Comment`) VALUES
 (@SGUID+000, 2, 5, 0, @WGUID+000, 4, 'Naxxramas - Deathknight Vindicator (3) Patrol 000'),
